@@ -18,6 +18,22 @@ Sample 341 shows why this matters. At Mach 0.75 and 1° angle of attack, its upp
 3. Install the dependencies with `python -m pip install numpy matplotlib jupyter`.
 4. Open `explore.ipynb` and run the cells in order.
 
-## Next step
 
-Fit a ridge regression baseline using Mach number, angle of attack, Reynolds number, and nine airfoil shape coefficients. Compare its predicted pressure curves with CFD on held-out geometries.
+## Ridge regression baseline
+
+I trained ridge regression on 397 CFD cases and evaluated it on 100
+held-out cases, keeping identical airfoil geometries in the same split.
+The inputs were Mach number, angle of attack, Reynolds number, and nine
+CST shape coefficients. The model predicted upper- and lower-surface Cp
+at 256 chordwise stations per side.
+
+| Model | Validation MAE in Cp |
+|---|---:|
+| Mean training pressure curve | 0.2022 |
+| Ridge regression | 0.0540 |
+
+Ridge reduced MAE by 73% and beat the mean-curve baseline on all 100
+validation cases. Its worst case was Sample 325 (Mach 0.70, AoA 4.8°,
+MAE 0.160). The CFD upper-surface curve shows a pressure plateau followed
+by a sharp rise near x/c = 0.33. Ridge predicted gradual pressure recovery
+and missed the jump.
