@@ -8,7 +8,7 @@ The notebook loads 497 training cases and plots the upper- and lower-surface pre
 
 Sample 341 shows why this matters. At Mach 0.75 and 1° angle of attack, its upper-surface pressure rises sharply around 43% chord. A model could predict the overall curve well and still miss the location of that jump.
 
-<img width="882" height="481" alt="image" src="https://github.com/user-attachments/assets/3cae349f-71c8-4561-aa79-9402282a5f13" />
+<img width="712" height="392" alt="image" src="https://github.com/user-attachments/assets/8ca1c58a-b585-475b-adb8-e650c450afac" />
 
 
 ## Run the notebook
