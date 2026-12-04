@@ -8,6 +8,9 @@ The notebook loads 497 training cases and plots the upper- and lower-surface pre
 
 Sample 341 shows why this matters. At Mach 0.75 and 1° angle of attack, its upper-surface pressure rises sharply around 43% chord. A model could predict the overall curve well and still miss the location of that jump.
 
+<img width="882" height="481" alt="image" src="https://github.com/user-attachments/assets/3cae349f-71c8-4561-aa79-9402282a5f13" />
+
+
 ## Run the notebook
 
 1. Download Case 3 (Airfoil) from the [AIAA benchmark file share](https://www.aiaa-appliedsurrogate.org/file-share).
