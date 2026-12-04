@@ -37,3 +37,5 @@ validation cases. Its worst case was Sample 325 (Mach 0.70, AoA 4.8°,
 MAE 0.160). The CFD upper-surface curve shows a pressure plateau followed
 by a sharp rise near x/c = 0.33. Ridge predicted gradual pressure recovery
 and missed the jump.
+
+<img width="1190" height="390" alt="image" src="https://github.com/user-attachments/assets/d15ed829-f300-47ef-ab95-754bca6a270d" />
