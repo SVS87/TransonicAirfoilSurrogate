@@ -12,6 +12,8 @@ The **Fourier neural operator (FNO)** gave the lowest average location error on 
 
 *Independent SU2 simulation of Sample 341 at freestream Mach 0.749. The black line marks Mach 1. The downstream edge of the upper-surface supersonic pocket aligns with a sharp pressure rise near 46% chord.*
 
+On the 10 qualifying AIAA test cases, predicting the full pressure curve with a Fourier neural operator (FNO) located the sharpest pressure rise more accurately on average than predicting its location directly with ridge regression: **2.60% vs. 3.23% of chord**. Yet inside the 2%-chord window where CFD showed its strongest rise, the FNO captured a median of only **25.9%** of the pressure increase.
+
 ## Official test results
 
 I evaluated surface pressure on **all 100 official test cases**. For the location comparison, I used the **10 cases** where CFD showed a pressure-coefficient rise of at least 0.20 across a window 2% of the chord wide. A location error of 3% chord means, for example, predicting the rise at 36% chord when CFD places it at 33%.
