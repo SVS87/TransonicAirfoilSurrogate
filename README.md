@@ -1,4 +1,4 @@
-# Transonic Airfoil Surrogate
+# Transonic Airfoil Surrogate Modeling
 
 Can a model predict the pressure distribution on an unseen airfoil? And if the quantity of interest is the location of a sharp pressure rise, is it better to predict that location directly or extract it from the predicted pressure curve?
 
