@@ -74,6 +74,22 @@ The PyTorch MLP has two 64-unit hidden layers with ReLU activations and 512 pres
 
 To calculate pressure-derived lift, I integrated pressure over straight panels around the airfoil contour and projected the resulting force onto the lift direction. With the original CFD pressures, this reproduced the reported lift coefficients to **0.00007 MAE** across validation. Resampling the CFD pressures changed the integrated lift coefficient by **0.00003** on average.
 
+### Independent CFD comparison on Sample 341
+
+I ran SU2 on the benchmark airfoil at Mach 0.749, 1.047° angle of attack,
+and Reynolds number 1.85 million. The Mach 1 contour outlines a supersonic
+pocket whose downstream edge aligns with the sharp upper-surface pressure rise.
+
+<img width="2110" height="1064" alt="sample_341_mach_field" src="https://github.com/user-attachments/assets/8baee614-8c0b-400b-9d0b-b5231efb1d25" />
+
+<img width="790" height="390" alt="image" src="https://github.com/user-attachments/assets/2e766939-6d5d-4a63-95a6-8e8cd95adaa0" />
+
+
+Using a 2%-chord window, SU2 placed the strongest pressure rise at 46.3%
+chord, about 3.1% of chord downstream of AIAA. The pressure-coefficient
+rise was 0.221 in SU2 and 0.201 in AIAA. The SU2 run reached its iteration
+limit before meeting the residual target, so the offset is preliminary.
+
 ## Run the notebook
 
 1. Download Case 3 (Airfoil) from the [AIAA benchmark file share](https://www.aiaa-appliedsurrogate.org/file-share).
