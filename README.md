@@ -1,6 +1,6 @@
 # Transonic Airfoil Surrogate Modeling
 
-Can a model locate a sharp pressure rise on an airfoil geometry it never saw during training? I tested two approaches on the AIAA Applied Surrogate Modeling Workshop benchmark. One predicts the location directly from airfoil shape and flow conditions. The other predicts the pressure along both surfaces and extracts the strongest rise from the upper-surface curve.
+Can a model locate a sharp pressure rise on an airfoil geometry it never saw during training? This project tests two approaches on the AIAA Applied Surrogate Modeling Workshop benchmark. One predicts the location directly from airfoil shape and flow conditions. The other predicts the pressure along both surfaces and extracts the strongest rise from the upper-surface curve.
 
 The **Fourier neural operator (FNO)** gave the lowest average location error on the 10 qualifying official test cases. Its strongest predicted rise was **2.60% of chord** from the CFD location on average, compared with **3.23%** for direct ridge regression and **5.80%** for a multilayer perceptron (MLP).
 
