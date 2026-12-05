@@ -1,8 +1,8 @@
+# Transonic Airfoil Surrogate Modeling
+
 <img width="916" height="346" alt="image" src="https://github.com/user-attachments/assets/a1736296-dc79-4059-87a5-dea2c3bffa7f" />
 
 *Sample 341 at freestream Mach 0.749. The black line marks Mach 1. The downstream edge of the supersonic pocket aligns with the sharp pressure rise near 46% chord.*
-
-# Transonic Airfoil Surrogate Modeling
 
 Can a model predict the pressure distribution on an unseen airfoil? And if the quantity of interest is the location of a sharp pressure rise, is it better to predict that location directly or extract it from the predicted pressure curve?
 
